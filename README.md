@@ -1,70 +1,41 @@
-# RealLifeLanguage 🌍
+# RealLifeLanguage — mobile-first MVP source
 
-### Learn the language. Live the culture.
+A React Native / Expo starter rebuilt into an interactive learning MVP.
 
-RealLifeLanguage is a global language-learning platform designed to teach people how to communicate naturally in real-life situations.
+## Included in this source package
 
-## 🎯 Our Mission
+- Responsive home screen for web, Android and iOS.
+- 10 selectable languages with vector flags. Persian uses a stylized historical Lion-and-Sun motif, not the current emblem.
+- 8 selectable real-life learning situations.
+- Lesson flow with phrase cards, meaning, context notes, phrase saving and a short knowledge check.
+- Progress indicators and saved phrases for the current app session.
+- Local starter phrase content for all 10 languages.
 
-Help workers, students, migrants, and travelers communicate confidently in their everyday lives.
+## Run locally
 
-We focus on practical communication, native expressions, colloquial language, cultural understanding, and real-world conversations.
+Open a terminal in `client/`:
 
-## 🌐 Supported Languages
+```bash
+npm install
+npx expo start --web
+```
 
-1. English
-2. Italian
-3. Arabic
-4. Spanish
-5. German
-6. Iranian Persian
-7. French
-8. Greek
-9. Mandarin Chinese
-10. Hindi
+For Android, run `npx expo start` and open the project in Expo Go, or create an Android development/production build using EAS.
 
-## 📚 Learning Situations
+## Important implementation status
 
-- Restaurant and Cafe
-- Shopping and Supermarket
-- University
-- Workplace
-- Airport and Transportation
-- Everyday Life
-- Social Communication
-- Healthcare and Emergencies
-- Government Offices
+This is a working MVP foundation, not a production-complete language platform yet.
 
-## 🎧 Learning Methods
+- The included phrase bank is a starter restaurant/café lesson (5 phrases per language). At this stage the lesson flow is reusable from all 8 situation cards, but the phrase bank is not yet separately authored for every situation. Expand and review the lesson content before public launch.
+- UI labels have initial translations for the 10 languages; some explanatory/helper copy and situation titles remain in English.
+- Progress and saved phrases are held in React state and reset when the app process is restarted. Add persistent local storage or a backend before release.
+- Audio playback, speech recognition, authentication, subscription payments, cloud sync, analytics and content-management tools are not connected. They require choosing providers and, where applicable, adding credentials.
+- The Persian Lion-and-Sun flag is a simplified vector illustration. Replace it with an approved, historically accurate asset if exact heraldic detail is required.
 
-- Text-based lessons
-- Native audio and pronunciation
-- Visual learning
-- Interactive conversations
-- AI-powered role-play
-- Slang and regional expressions
-- Cultural explanations
+## Suggested next integrations
 
-## 📱 Platforms
-
-- Android
-- Web
-
-## 🛠 Technology
-
-- React Native
-- Expo
-- TypeScript
-- PostgreSQL
-- AI Integration
-
-## 🚀 Initial Development
-
-The first version will focus on English and Italian, with A1, A2, and B1 learning levels.
-
-## 🌍 Vision
-
-To make language learning practical, natural, and accessible to everyone.
-
----
-Created by Fazil Sobhani
+1. Persistent storage: AsyncStorage or a backend account.
+2. Voice: a text-to-speech provider and speech-recognition provider.
+3. Backend: lesson/content API, user accounts and progress sync.
+4. Payments: App Store / Google Play compliant subscriptions.
+5. Content: editorially reviewed, scenario-specific lessons and quizzes for every language.
